@@ -1,0 +1,67 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+}
+.calculator-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 500px; /* ปรับให้กว้างขึ้นรองรับข้อความยาวๆ */
+    text-align: center;
+    box-sizing: border-box;
+}
+h2 { margin-top: 0; color: #333; margin-bottom: 5px; }
+.input-group { margin-bottom: 15px; text-align: left; }
+.input-group label { display: block; margin-bottom: 5px; color: #444; font-weight: bold; font-size: 14px; }
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+button:hover { background-color: #0056b3; }
+#result { 
+    margin-top: 25px; 
+    font-size: 15px; 
+    line-height: 1.6; 
+    text-align: left; /* จัดให้อ่านง่าย */
+    display: none; /* ซ่อนไว้ก่อนจนกว่าจะกดคำนวณ */
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+#result h3 { margin-top: 0; margin-bottom: 10px; font-size: 20px;}
+#result ul { margin-top: 5px; padding-left: 20px; }
+#result li { margin-bottom: 5px; }
+.highlight { font-weight: bold; color: #0056b3; }
+
+/* --- โค้ดเสริมสำหรับจัดขนาดโลโก้ --- */
+.uni-logo {
+    max-width: 120px;  /* <-- 🎯 แก้เลขตรงนี้เพื่อปรับขนาดรูปครับ */
+    height: auto;      /* ให้ความสูงปรับอัตโนมัติ รูปจะไม่เบี้ยว */
+    margin-bottom: 4px; /* เว้นระยะห่างจากหัวข้อ "คำนวณ BMI" ด้านล่าง */
+    display: block;    /* บรรทัดนี้กับ 2 บรรทัดล่าง ช่วยจัดให้โลโก้อยู่กึ่งกลาง */
+    margin-left: auto;
+    margin-right: auto;
+}
