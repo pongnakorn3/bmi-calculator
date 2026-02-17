@@ -14,7 +14,7 @@ body {
     border-radius: 12px;
     box-shadow: 0 4px 12px rgba(0,0,0,0.1);
     width: 100%;
-    max-width: 500px; /* ปรับให้กว้างขึ้นรองรับข้อความยาวๆ */
+    max-width: 500px;
     text-align: center;
     box-sizing: border-box;
 }
@@ -30,7 +30,6 @@ h2 { margin-top: 0; color: #333; margin-bottom: 5px; }
     font-size: 16px;
 }
 button {
-    background-color: #007bff;
     color: white;
     border: none;
     padding: 14px 20px;
@@ -41,13 +40,19 @@ button {
     font-weight: bold;
     transition: background 0.3s;
 }
-button:hover { background-color: #0056b3; }
+.btn-primary { background-color: #007bff; }
+.btn-primary:hover { background-color: #0056b3; }
+.btn-success { background-color: #28a745; }
+.btn-success:hover { background-color: #218838; }
+.btn-danger { background-color: #dc3545; }
+.btn-danger:hover { background-color: #c82333; }
+
 #result { 
     margin-top: 25px; 
     font-size: 15px; 
     line-height: 1.6; 
-    text-align: left; /* จัดให้อ่านง่าย */
-    display: none; /* ซ่อนไว้ก่อนจนกว่าจะกดคำนวณ */
+    text-align: left; 
+    display: none; 
     padding-top: 20px;
     border-top: 1px solid #eee;
 }
@@ -56,12 +61,29 @@ button:hover { background-color: #0056b3; }
 #result li { margin-bottom: 5px; }
 .highlight { font-weight: bold; color: #0056b3; }
 
-/* --- โค้ดเสริมสำหรับจัดขนาดโลโก้ --- */
 .uni-logo {
-    max-width: 120px;  /* <-- 🎯 แก้เลขตรงนี้เพื่อปรับขนาดรูปครับ */
-    height: auto;      /* ให้ความสูงปรับอัตโนมัติ รูปจะไม่เบี้ยว */
-    margin-bottom: 4px; /* เว้นระยะห่างจากหัวข้อ "คำนวณ BMI" ด้านล่าง */
-    display: block;    /* บรรทัดนี้กับ 2 บรรทัดล่าง ช่วยจัดให้โลโก้อยู่กึ่งกลาง */
+    max-width: 120px; 
+    height: auto;      
+    margin-bottom: 15px; 
+    display: block;    
     margin-left: auto;
     margin-right: auto;
 }
+
+.hidden { display: none !important; }
+.history-box { 
+    margin-top: 10px; 
+    text-align: left; 
+    background: #f8f9fa; 
+    padding: 15px; 
+    border-radius: 8px; 
+    border: 1px solid #e9ecef;
+    height: 150px; 
+    overflow-y: auto; 
+    font-size: 14px;
+}
+.history-item { 
+    border-bottom: 1px solid #ddd; 
+    padding: 8px 0; 
+}
+.history-item:last-child { border-bottom: none; }

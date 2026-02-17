@@ -3,32 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>โปรแกรมคำนวณ BMI (เกณฑ์เอเชีย)</title>
+    <title>BMI Calculator with Database</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="calculator-card">
-        <img src="logo.png" alt="โลโก้มหาวิทยาลัย" class="uni-logo">
-        
-        <h2>คำนวณ BMI</h2>
-        <p style="color: #666; font-size: 14px; margin-top: -10px;">ประเมินความเสี่ยงโรคอ้วน (เกณฑ์เอเชีย)</p>
+<div class="calculator-card">
+    <img src="logo.png" alt="University Logo" class="uni-logo">
+    
+    <h2>โปรแกรมคำนวณ BMI ⚖️</h2>
+
+    <div id="authSection">
+        <p style="color: #666; font-size: 14px; margin-bottom: 20px;">กรุณาเข้าสู่ระบบเพื่อใช้งานและบันทึกข้อมูล</p>
+        <div class="input-group">
+            <input type="email" id="email" placeholder="อีเมล" required>
+        </div>
+        <div class="input-group">
+            <input type="password" id="password" placeholder="รหัสผ่าน (6 ตัวขึ้นไป)" required>
+        </div>
+        <button id="btnLogin" class="btn-primary">เข้าสู่ระบบ (Login)</button>
+        <button id="btnRegister" class="btn-success" style="margin-top: 10px;">สมัครสมาชิก (Register)</button>
+    </div>
+
+    <div id="appSection" class="hidden">
+        <p style="color: #28a745; font-size: 14px; font-weight: bold; margin-bottom: 15px;">✅ เข้าสู่ระบบสำเร็จ!</p>
         
         <div class="input-group">
             <label for="weight">น้ำหนัก (กิโลกรัม)</label>
-            <input type="number" id="weight" placeholder="เช่น 65" step="0.1">
+            <input type="number" id="weight" placeholder="เช่น 65">
         </div>
-        
         <div class="input-group">
             <label for="height">ส่วนสูง (เซนติเมตร)</label>
             <input type="number" id="height" placeholder="เช่น 170">
         </div>
         
-        <button id="calcBtn">คำนวณผลลัพธ์</button>
+        <button id="calcBtn" class="btn-primary">คำนวณ BMI & บันทึกข้อมูล</button>
         
         <div id="result"></div>
-    </div>
 
-    <script src="script.js"></script>
+        <h4 style="margin-top: 30px; text-align: left; color: #444;">🕒 ประวัติของคุณ</h4>
+        <div class="history-box" id="historyList">
+            </div>
+
+        <button id="btnLogout" class="btn-danger" style="margin-top: 20px;">ออกจากระบบ (Logout)</button>
+    </div>
+</div>
+
+<script type="module" src="script.js"></script>
 </body>
 </html>
